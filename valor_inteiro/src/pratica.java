@@ -16,12 +16,11 @@ public class pratica {
 		dif = (A * B - C * D);
 		
 		
-		
-		
-		System.out.println("DIFERECNA = " + dif);
+		System.out.println("DIFERECA = " + dif);
 		
 		sc.close();
 
 	}
 
 }
+
